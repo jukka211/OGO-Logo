@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>OGO Grid</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="controls">
+    <div class="row">
+      <label>
+        COLS <span id="colsVal" class="val">6</span>
+        <input id="cols" type="range" min="3" max="30" step="1" value="6" />
+      </label>
+
+      <label>
+        ROWS <span id="rowsVal" class="val">5</span>
+        <input id="rows" type="range" min="3" max="5" step="1" value="5" />
+      </label>
+
+      <label>
+        LETTER SIZE <span id="sizeVal" class="val">180</span>
+        <input id="size" type="range" min="80" max="320" step="1" value="180" />
+      </label>
+
+      <label>
+        CELL SHAPE
+        <select id="shape">
+  <optgroup label="2D">
+    <option value="rect" selected>Rect</option>
+    <option value="ellipse">Ellipse</option>
+    <option value="line">Line</option>
+    <option value="arc">Arc</option>
+    <option value="textO">Text ("G")</option>
+    <option value="image">Image (preloaded)</option>
+  </optgroup>
+  <optgroup label="3D">
+    <option value="sphere">Sphere</option>
+    <option value="box">Box</option>
+  </optgroup>
+</select>
+
+      </label>
+
+      <label>
+        MODE
+        <select id="mode">
+          <option value="default" selected>Default 3 Letters</option>
+          <option value="draw">Draw</option>
+          <option value="random">Random</option>
+        </select>
+      </label>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.9.4/lib/p5.min.js"></script>
+  <script src="sketch.js"></script>
+</body>
+</html>
